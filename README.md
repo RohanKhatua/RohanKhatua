@@ -18,7 +18,7 @@ A week of building my own tools and then reshaping the portfolio around them: a 
 
 ## What I work with
 
-- **Languages:** TypeScript, JavaScript, Go, Rust, Python, C++ and Dart
+- **Languages:** TypeScript, JavaScript, Go, Python, C++ and Dart
 - **Web & mobile:** React, Next.js, Node.js, Tailwind CSS and Flutter
 - **Data & infrastructure:** PostgreSQL, MongoDB, Docker, AWS and Cloudflare
 
@@ -27,8 +27,8 @@ A week of building my own tools and then reshaping the portfolio around them: a 
 **[Hacker News — But Better](https://github.com/RohanKhatua/hackernews)**  
 A redesigned Hacker News reader with a newsletter, recommendations and a responsive interface. Built with Next.js, TypeScript, Prisma and PostgreSQL.
 
-**[Meet Me in the Middle](https://github.com/RohanKhatua/mmitm)**  
-A Rust backend that recommends meeting places for groups, considering travel time and fairness.
+**[Meet Me in the Middle](https://github.com/RohanKhatua/meet-me-in-the-middle)**  
+Recommends meeting places for groups by the longest trip anyone makes. Built with TypeScript, Next.js and Cloudflare Workers.
 
 **[Flight Display](https://github.com/RohanKhatua/flight-display)**  
 A configurable Python CLI that displays nearby aircraft on an airport-style departure board.
