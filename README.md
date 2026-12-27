@@ -7,16 +7,13 @@ Full-stack developer building useful things for the web and exploring how softwa
 <!-- WEEKLY-START -->
 ## This week on GitHub
 
-*Week of Nov 30 – Dec 6 · 49 commits · 36 PRs merged*
+*Week of Dec 21 – Dec 27 · 32 commits · 14 PRs merged*
 
-A shipping week: the portfolio, the meeting-place finder and the HN reader all got redesign passes, and a few side projects went from scaffold to first release — a Rust chess engine, an F1 strategy tool and a great-circle route planner.
+A week of building my own tools and then reshaping the portfolio around them: a home Wi-Fi monitor went from nothing to multi-network in a few days, the portfolio picked up a résumé editor and a job-search page before its home page was redone, and the HN reader got a cheaper database setup.
 
-- **[RohanKhatua/hackernews](https://github.com/RohanKhatua/hackernews)** — 31 commits. Redesigned the reader to match the rohankhatua.dev board, moved the newsletter sign-up to the top of the feed on phones, turned AI/SEO crawlers away before render to cut Worker usage, and finished the Prisma 7 and Tailwind v4 migrations.
-- **[RohanKhatua/port2](https://github.com/RohanKhatua/port2)** — 15 PRs merged. Rebuilt the portfolio as a chessboard home page with the résumé generated from one LaTeX source, described every project once in `lib/projects.ts`, added hourly health checks (public up-dot, private `/status`) and preview deploys from GitHub Actions, and made the link-preview cards work everywhere, including WhatsApp's square crop.
-- **[RohanKhatua/meet-me-in-the-middle](https://github.com/RohanKhatua/meet-me-in-the-middle)** — 6 PRs merged. Rehosted the meeting-place finder on Cloudflare with a transit-map redesign, auto-deploys on merge, a Bengaluru hero with a draggable meeting point, keyboard-friendly quick search and fixes for the join dialog and touch dragging on phones.
-- **[RohanKhatua/flight-display](https://github.com/RohanKhatua/flight-display)** — 6 commits. Shipped a web departure board at flights.rohankhatua.dev, swapped adsb.fi for adsb.lol and OpenSky keys, backed off rate-limited feeds, and clamped negative barometric altitudes to 0 ft.
-- **[RohanKhatua/asteroid](https://github.com/RohanKhatua/asteroid)** — 3 commits. Finished the Go interpreter — Pratt parser, evaluator and a Result tab — and added a browser playground for the lexer and parser.
-- **[RohanKhatua/metro-lines](https://github.com/RohanKhatua/metro-lines)** — 3 commits. New: schematic metro maps drawn from OpenStreetMap and deployed to Workers, with screen-pixel strokes and label hiding when zoomed out.
+- **[RohanKhatua/port2](https://github.com/RohanKhatua/port2)** — 18 commits, 7 PRs merged. Added a private résumé editor that publishes instantly and keeps its history, with the résumé separated from the site's text, a `/jobs` page showing my job search from Notion, and a build-order fix for deploys. Then replaced the chessboard home page with a plain directory, a textured page and a drawn footer scene (reused for the link-preview card), and switched project listings to pictures.
+- **[RohanKhatua/netwatch](https://github.com/RohanKhatua/netwatch)** — 12 commits, 5 PRs merged. New: a home Wi-Fi health monitor with a household dashboard. Stopped trusting self-reported device names, added an hourly router-settings drift check and support for several networks, made device trust apply per network, and documented opening the dashboard from a phone over Tailscale.
+- **[RohanKhatua/hackernews](https://github.com/RohanKhatua/hackernews)** — 2 PRs merged. Changed the reader so the free-tier Neon database stays asleep most of the day, and bumped 42 dependencies in one grouped update.
 <!-- WEEKLY-END -->
 
 ## What I work with
